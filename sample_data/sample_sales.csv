@@ -1,0 +1,6 @@
+Order Date,Order ID,Product,Category,Quantity,Sales,Profit
+2025-01-05,ORD001,Laptop,Electronics,1,75000,12000
+2025-01-08,ORD002,Mouse,Electronics,3,1500,450
+2025-01-12,ORD003,Office Chair,Furniture,2,18000,3000
+2025-02-03,ORD004,Keyboard,Electronics,2,2400,700
+2025-02-10,ORD005,Desk,Furniture,1,12000,2200

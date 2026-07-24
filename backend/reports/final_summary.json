@@ -1,0 +1,236 @@
+{
+  "generated_at": "2026-07-23T03:58:13.187436",
+  "total_revenue": 2392860.97,
+  "total_profit": 803491.05,
+  "profit_margin_pct": 33.58,
+  "total_orders": 5000,
+  "avg_order_value": 478.57,
+  "top_region": "East",
+  "top_region_revenue": 545604.2,
+  "top_product": "Running Shoes",
+  "top_product_revenue": 227148.55,
+  "lowest_margin_segment": "North / Sports",
+  "lowest_margin_pct": 26.09,
+  "customer_segments": {
+    "Loyal": 141,
+    "High-Value": 105,
+    "At-Risk": 100,
+    "Low-Value": 54
+  },
+  "forecast_model": "RandomForest",
+  "forecast_mae": 6185.91,
+  "forecast_rmse": 7468.18,
+  "forecast_mape_pct": 9.65,
+  "next_6_months_forecast": [
+    {
+      "month": "2026-01",
+      "predicted_revenue": 68293.03
+    },
+    {
+      "month": "2026-02",
+      "predicted_revenue": 62322.92
+    },
+    {
+      "month": "2026-03",
+      "predicted_revenue": 70033.74
+    },
+    {
+      "month": "2026-04",
+      "predicted_revenue": 65799.89
+    },
+    {
+      "month": "2026-05",
+      "predicted_revenue": 76779.73
+    },
+    {
+      "month": "2026-06",
+      "predicted_revenue": 66913.57
+    }
+  ],
+  "anomaly_months_count": 0,
+  "anomaly_months": [],
+  "segment_next_month_forecast": [
+    {
+      "segment_type": "Category",
+      "segment_value": "Sports",
+      "next_month": "2026-01",
+      "predicted_revenue": 19575.95
+    },
+    {
+      "segment_type": "Category",
+      "segment_value": "Beauty",
+      "next_month": "2026-01",
+      "predicted_revenue": 15794.6
+    },
+    {
+      "segment_type": "Category",
+      "segment_value": "Home & Kitchen",
+      "next_month": "2026-01",
+      "predicted_revenue": 12690.43
+    },
+    {
+      "segment_type": "Category",
+      "segment_value": "Electronics",
+      "next_month": "2026-01",
+      "predicted_revenue": 11926.3
+    },
+    {
+      "segment_type": "Category",
+      "segment_value": "Apparel",
+      "next_month": "2026-01",
+      "predicted_revenue": 9215.64
+    },
+    {
+      "segment_type": "Product",
+      "segment_value": "Cricket Bat",
+      "next_month": "2026-01",
+      "predicted_revenue": 8223.23
+    },
+    {
+      "segment_type": "Product",
+      "segment_value": "Vacuum Cleaner",
+      "next_month": "2026-01",
+      "predicted_revenue": 7828.52
+    },
+    {
+      "segment_type": "Product",
+      "segment_value": "Shampoo",
+      "next_month": "2026-01",
+      "predicted_revenue": 5867.55
+    },
+    {
+      "segment_type": "Product",
+      "segment_value": "Running Shoes",
+      "next_month": "2026-01",
+      "predicted_revenue": 5591.2
+    },
+    {
+      "segment_type": "Product",
+      "segment_value": "Laptop Stand",
+      "next_month": "2026-01",
+      "predicted_revenue": 4709.9
+    },
+    {
+      "segment_type": "Region",
+      "segment_value": "East",
+      "next_month": "2026-01",
+      "predicted_revenue": 16568.49
+    },
+    {
+      "segment_type": "Region",
+      "segment_value": "Central",
+      "next_month": "2026-01",
+      "predicted_revenue": 13981.57
+    },
+    {
+      "segment_type": "Region",
+      "segment_value": "North",
+      "next_month": "2026-01",
+      "predicted_revenue": 12621.25
+    },
+    {
+      "segment_type": "Region",
+      "segment_value": "South",
+      "next_month": "2026-01",
+      "predicted_revenue": 11712.18
+    },
+    {
+      "segment_type": "Region",
+      "segment_value": "West",
+      "next_month": "2026-01",
+      "predicted_revenue": 11465.88
+    }
+  ],
+  "segment_forecast_accuracy": [
+    {
+      "SegmentType": "Region",
+      "SegmentValue": "Central",
+      "Model": "LinearRegression",
+      "MAPE_pct": 13.38
+    },
+    {
+      "SegmentType": "Region",
+      "SegmentValue": "East",
+      "Model": "RandomForest",
+      "MAPE_pct": 15.62
+    },
+    {
+      "SegmentType": "Region",
+      "SegmentValue": "North",
+      "Model": "LinearRegression",
+      "MAPE_pct": 16.41
+    },
+    {
+      "SegmentType": "Region",
+      "SegmentValue": "South",
+      "Model": "LinearRegression",
+      "MAPE_pct": 26.8
+    },
+    {
+      "SegmentType": "Region",
+      "SegmentValue": "West",
+      "Model": "RandomForest",
+      "MAPE_pct": 18.59
+    },
+    {
+      "SegmentType": "Category",
+      "SegmentValue": "Apparel",
+      "Model": "RandomForest",
+      "MAPE_pct": 15.88
+    },
+    {
+      "SegmentType": "Category",
+      "SegmentValue": "Beauty",
+      "Model": "RandomForest",
+      "MAPE_pct": 24.67
+    },
+    {
+      "SegmentType": "Category",
+      "SegmentValue": "Electronics",
+      "Model": "LinearRegression",
+      "MAPE_pct": 43.71
+    },
+    {
+      "SegmentType": "Category",
+      "SegmentValue": "Home & Kitchen",
+      "Model": "LinearRegression",
+      "MAPE_pct": 30.01
+    },
+    {
+      "SegmentType": "Category",
+      "SegmentValue": "Sports",
+      "Model": "LinearRegression",
+      "MAPE_pct": 14.02
+    },
+    {
+      "SegmentType": "Product",
+      "SegmentValue": "Running Shoes",
+      "Model": "RandomForest",
+      "MAPE_pct": 17.35
+    },
+    {
+      "SegmentType": "Product",
+      "SegmentValue": "Shampoo",
+      "Model": "RandomForest",
+      "MAPE_pct": 34.93
+    },
+    {
+      "SegmentType": "Product",
+      "SegmentValue": "Cricket Bat",
+      "Model": "LinearRegression",
+      "MAPE_pct": 27.37
+    },
+    {
+      "SegmentType": "Product",
+      "SegmentValue": "Vacuum Cleaner",
+      "Model": "LinearRegression",
+      "MAPE_pct": 93.76
+    },
+    {
+      "SegmentType": "Product",
+      "SegmentValue": "Laptop Stand",
+      "Model": "LinearRegression",
+      "MAPE_pct": 90.57
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Data Validation Report</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #F1F3F8; color: #17233D; padding: 40px; }
+  .card { background: #fff; border: 1px solid #DCE1EC; border-radius: 8px; padding: 24px; max-width: 640px; margin: auto; }
+  h1 { font-size: 22px; margin-bottom: 4px; }
+  .sub { color: #6B7688; font-size: 13px; margin-bottom: 24px; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 10px 4px; border-bottom: 1px solid #DCE1EC; font-size: 14px; }
+  td.val { text-align: right; font-family: 'Courier New', monospace; font-weight: bold; }
+  .flag { color: #FF6F59; }
+  .ok { color: #1F9D74; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>Data Validation Report</h1>
+    <div class="sub">Generated 2026-07-23 03:58</div>
+    <table>
+      <tr><td>Rows before cleaning</td><td class="val">5025</td></tr>
+      <tr><td>Rows after cleaning</td><td class="val">5000</td></tr>
+      <tr><td>Duplicate rows removed</td><td class="val flag">25</td></tr>
+      <tr><td>Missing values (before)</td><td class="val">225</td></tr>
+      <tr><td>Missing values (after)</td><td class="val ok">0</td></tr>
+      <tr><td>Rows with invalid dates dropped</td><td class="val ok">0</td></tr>
+      <tr><td>Rows with invalid price/qty removed</td><td class="val ok">0</td></tr>
+    </table>
+  </div>
+</body>
+</html>

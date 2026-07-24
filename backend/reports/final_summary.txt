@@ -1,0 +1,59 @@
+============================================================
+  RETAIL SALES ANALYTICS — FINAL SUMMARY
+============================================================
+Generated: 2026-07-23T03:58:13.187436
+
+-- Headline KPIs --
+  Total Revenue:        $2,392,860.97
+  Total Profit:         $803,491.05
+  Profit Margin:        33.58%
+  Total Orders:         5,000
+  Avg Order Value:      $478.57
+
+-- Highlights --
+  Top Region:           East ($545,604.20)
+  Top Product:          Running Shoes ($227,148.55)
+  Lowest-Margin Segment:North / Sports (26.09%)
+
+-- Customer Segments --
+  Loyal       : 141 customers
+  High-Value  : 105 customers
+  At-Risk     : 100 customers
+  Low-Value   : 54 customers
+
+-- Forecast Model --
+  MAE:  6,185.91
+  RMSE: 7,468.18
+  MAPE: 9.65%
+
+-- Next 6 Months Forecast --
+  2026-01: $68,293.03
+  2026-02: $62,322.92
+  2026-03: $70,033.74
+  2026-04: $65,799.89
+  2026-05: $76,779.73
+  2026-06: $66,913.57
+
+-- Anomalies Detected: 0 --
+
+-- Next Month Forecast by Segment --
+  [Category]
+    Sports             (2026-01): $19,575.95
+    Beauty             (2026-01): $15,794.60
+    Home & Kitchen     (2026-01): $12,690.43
+    Electronics        (2026-01): $11,926.30
+    Apparel            (2026-01): $9,215.64
+  [Product]
+    Cricket Bat        (2026-01): $8,223.23
+    Vacuum Cleaner     (2026-01): $7,828.52
+    Shampoo            (2026-01): $5,867.55
+    Running Shoes      (2026-01): $5,591.20
+    Laptop Stand       (2026-01): $4,709.90
+  [Region]
+    East               (2026-01): $16,568.49
+    Central            (2026-01): $13,981.57
+    North              (2026-01): $12,621.25
+    South              (2026-01): $11,712.18
+    West               (2026-01): $11,465.88
+
+============================================================
